@@ -5,6 +5,5 @@ __pycache__/
 *.pyc
 .DS_Store
 wine_clustering-executed.ipynb
-screenshots/
 
 
